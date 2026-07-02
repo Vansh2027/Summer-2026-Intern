@@ -1,0 +1,2 @@
+<activity android:name=".SecondActivity" />
+<activity android:name=".ThirdActivity" />
